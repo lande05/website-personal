@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Database | XI RPL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>RPL<span>Learn.</span></h2>
+        <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#materi">Materi</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="subtitle">PEMBELAJARAN KELAS XI RPL</p>
+        <h1>Belajar Database<br>
+        <span>Lebih Mudah dan Praktis.</span></h1>
+        <p>
+            Pelajari dasar-dasar database mulai dari pengertian,
+            fungsi, komponen, hingga perintah SQL.
+        </p>
+        <a href="#materi" class="btn">Mulai Belajar</a>
+    </div>
+</section>
+
+<section class="materi" id="materi">
+    <h2>Materi Pembelajaran Database</h2>
+    <p class="deskripsi">Pelajari materi berikut untuk memahami database.</p>
+
+    <input type="text" id="search"
+    placeholder="Cari materi database...">
+
+    <div class="container" id="materiContainer">
+
+        <div class="card">
+            <h3>01. Pengertian Database</h3>
+            <p>
+                Database atau basis data adalah kumpulan data
+                yang disimpan secara terstruktur sehingga mudah
+                dikelola, dicari, dan diperbarui.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>02. Fungsi Database</h3>
+            <p>
+                Database berfungsi untuk menyimpan data,
+                memudahkan pencarian, mengurangi data ganda,
+                dan menjaga keamanan informasi.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>03. Jenis Database</h3>
+            <p>
+                Beberapa jenis database yaitu Relational Database,
+                Hierarchical Database, Network Database,
+                dan NoSQL Database.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>04. DBMS</h3>
+            <p>
+                DBMS (Database Management System) merupakan
+                perangkat lunak untuk membuat dan mengelola
+                database. Contohnya MySQL, SQLite, dan PostgreSQL.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>05. Komponen Database</h3>
+            <p>
+                Komponen database terdiri dari tabel, field,
+                record, primary key, dan foreign key.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>06. SQL</h3>
+            <p>
+                SQL (Structured Query Language) adalah bahasa
+                yang digunakan untuk mengelola dan mengambil
+                data dari database.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="sql">
+    <h2>Perintah Dasar SQL</h2>
+    <p>Berikut beberapa contoh perintah SQL.</p>
+
+    <div class="sql-container">
+
+        <div class="sql-card">
+            <h3>CREATE</h3>
+            <p>Membuat database baru.</p>
+            <pre>CREATE DATABASE sekolah;</pre>
+        </div>
+
+        <div class="sql-card">
+            <h3>INSERT</h3>
+            <p>Menambahkan data.</p>
+            <pre>INSERT INTO siswa
+VALUES ('101', 'Rizky');</pre>
+        </div>
+
+        <div class="sql-card">
+            <h3>SELECT</h3>
+            <p>Menampilkan data.</p>
+            <pre>SELECT * FROM siswa;</pre>
+        </div>
+
+        <div class="sql-card">
+            <h3>UPDATE</h3>
+            <p>Mengubah data.</p>
+            <pre>UPDATE siswa
+SET nama='Ragil'
+WHERE nis='101';</pre>
+        </div>
+
+        <div class="sql-card">
+            <h3>DELETE</h3>
+            <p>Menghapus data.</p>
+            <pre>DELETE FROM siswa
+WHERE nis='101';</pre>
+        </div>
+
+        <div class="sql-card">
+            <h3>DROP</h3>
+            <p>Menghapus tabel.</p>
+            <pre>DROP TABLE siswa;</pre>
+        </div>
+
+    </div>
+</section>
+
+<section class="tentang" id="tentang">
+    <h2>Tentang Website</h2>
+    <p>
+        Website ini dibuat sebagai project akhir semester
+        kelas XI Rekayasa Perangkat Lunak (RPL).
+        Tujuannya adalah membantu siswa mempelajari
+        materi Database dengan lebih mudah.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 | Project Akhir Semester XI RPL</p>
+    <p>SMK Muhammadiyah 2 Pekanbaru</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
